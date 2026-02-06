@@ -1,0 +1,30 @@
+Create a Spring Boot application using Maven and Java 17.
+
+Add dependencies:
+- spring-boot-starter-web
+- spring-boot-starter-security
+- spring-boot-starter-data-mongodb
+- spring-boot-starter-validation
+- springdoc-openapi-starter-webmvc-ui
+- lombok
+- jjwt-api, jjwt-impl, jjwt-jackson
+
+Configure application.properties:
+- server.port=8080
+- spring.data.mongodb.uri=mongodb://localhost:27017/todo_db
+
+Configure Swagger:
+- Swagger UI available at /swagger-ui.html
+- OpenAPI JSON available at /v3/api-docs
+
+Create base package structure:
+com.todoapp
+ ├── config
+ ├── controller
+ ├── dto
+ ├── model
+ ├── repository
+ ├── security
+ └── service
+
+Ensure application starts successfully and Swagger UI loads.
